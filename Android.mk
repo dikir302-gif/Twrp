@@ -18,6 +18,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifeq ($(TARGET_DEVICE), m11q)
+ifeq ($(TARGET_DEVICE), m14x)
 include $(call all-subdir-makefiles,$(LOCAL_PATH))
 endif
